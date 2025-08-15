@@ -1,11 +1,11 @@
 {
-  "name": "SoundProof",
-  "short_name": "SoundProof",
-  "description": "Pay-once music discovery platform. Own tracks forever, discover tomorrow's artists today.",
+  "name": "GoldenBayCo",
+  "short_name": "GoldenBayCo",
+  "description": "Discover and own unique music from tomorrow's artists today - a pay-once platform where listeners support emerging creators directly",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0f0f23",
-  "theme_color": "#8b5cf6",
+  "theme_color": "#f59e0b",
   "orientation": "portrait-primary",
   "categories": ["music", "entertainment", "social"],
   "lang": "en",
@@ -88,7 +88,7 @@
   },
   "protocol_handlers": [
     {
-      "protocol": "soundproof",
+      "protocol": "goldenbayco",
       "url": "/track/%s"
     }
   ],
